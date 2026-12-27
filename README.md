@@ -14,7 +14,7 @@ It holds no game code. Everything that moves the player lives in the packages, s
 
 ### Status
 
-Version 0.1: Unity 6000.6, URP.
+Version 0.1: Unity 6000.7, URP.
 
 * `Packages/manifest.json`: `3d-unity-core`, `3d-unity-input`, `3d-unity-character`, `3d-constructor-character-view-camera`, `3d-constructor-character-view-controls` from GitHub (every `com.itkamianets.*` package is listed, since Unity does not resolve git dependencies of git packages)
 * `Assets/Scenes/Playground.unity` (the build scene): a test level with steps, a walkable 30° ramp, a 60° ramp that slides, a low tunnel to crouch through, a wall for third-person camera collision, a crate and a platform to jump on
@@ -41,7 +41,7 @@ The project cannot resolve its packages until `3d-unity-input`, `3d-unity-charac
 ### Setup
 
 1. Copy this repository into a new folder named after the game (or use it as a GitHub template repository) and remove its `.git` folder.
-2. Open the folder with Unity 6000.6 (Unity Hub → Add → Add project from disk).
+2. Open the folder with Unity 6000.7 (Unity Hub → Add → Add project from disk).
 3. Rename the game in Project Settings → Player: Company Name, Product Name, and the Android/Standalone package identifier (`com.itkamianets.charactergame`).
 4. Press Play in `Playground` to check the controls.
 5. Pin package versions for a stable game: append `#v0.1.0` (a git tag) to each `com.itkamianets.*` URL in `Packages/manifest.json`.
